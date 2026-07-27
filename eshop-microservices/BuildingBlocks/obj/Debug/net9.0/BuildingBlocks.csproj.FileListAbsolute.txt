@@ -1,0 +1,12 @@
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\bin\Debug\net9.0\BuildingBlocks.deps.json
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\bin\Debug\net9.0\BuildingBlocks.dll
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\bin\Debug\net9.0\BuildingBlocks.pdb
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.csproj.AssemblyReference.cache
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.GeneratedMSBuildEditorConfig.editorconfig
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.AssemblyInfoInputs.cache
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.AssemblyInfo.cs
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.csproj.CoreCompileInputs.cache
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.dll
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\refint\BuildingBlocks.dll
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\BuildingBlocks.pdb
+D:\WorkSpace\EShopMicroServices\EShopMicroServices\eshop-microservices\BuildingBlocks\obj\Debug\net9.0\ref\BuildingBlocks.dll
